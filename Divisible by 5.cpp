@@ -3,18 +3,16 @@ using namespace std;
 
 int main()
 {
-	int disc,bill,ammount;
-	cout<<"Enter a Bill"<<endl;
-	cin>>bill;
-	if(bill>=1000)
+	int num;
+	cout<<"Enter number"<<endl;
+	cin>>num;
+	if(num%5==0)
 	{
-		disc=bill*0.10;
-		ammount=bill*0.90;
-		cout<<"Ammount is:"<<ammount<<endl;
+		cout<<"Divisible by 5"<<endl;
 	}
 	else
 	{
-		ammount=bill;
-		cout<<"Ammount is"<<ammount<<endl;
+		cout<<"Not divisible by 5"<<endl;
 	}
+	return 0;
 }
