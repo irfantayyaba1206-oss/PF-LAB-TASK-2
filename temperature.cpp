@@ -3,15 +3,16 @@ using namespace std;
 
 int main()
 {
-	int num;
-	cout<<"Enter a number"<<endl;
-	cin>>num;
-	if(num%5==0)
+	int temp;
+	cout<<"Enter temperature"<<endl;
+	cin>>temp;
+	if(temp>30)
 	{
-		cout<<"Divisible by 5"<<endl;
+		cout<<"HOT"<<endl;
 	}
 	else
 	{
-		cout<<"Not divisible by 5"<<endl;
+		cout<<"COLD"<<endl;
 	}
+	return 0;
 }
