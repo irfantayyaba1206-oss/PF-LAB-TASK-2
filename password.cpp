@@ -3,16 +3,17 @@ using namespace std;
 
 int main()
 {
-	int speed;
-	cout<<"Enter a speed"<<endl;
-	cin>>speed;
-	if(speed<=60)
+	int pass;
+	cout<<"Enter password"<<endl;
+	cin>>pass;
+	if(pass==1234)
 	{
-		cout<<"SAFE"<<endl;
+		cout<<"Access granted"<<endl;
 	}
 	else 
 	{
-		cout<<"over speed limit"<<endl;
+		cout<<"Access denied"<<endl;
 	}
+	return 0;
 }
 
